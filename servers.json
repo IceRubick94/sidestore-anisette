@@ -1,8 +1,36 @@
 {
   "servers": [
     {
-      "name": "StikStore",
-      "address": "https://link-server-stikstore-cua-ban.com"
+      "name": "SideStore (New)",
+      "address": "https://new.ani.sidestore.io"
+    },
+    {
+      "name": "SideStore Main",
+      "address": "https://ani.sidestore.io"
+    },
+    {
+      "name": "SideStore (.app)",
+      "address": "https://ani.sidestore.app"
+    },
+    {
+      "name": "SideStore (Windows ADI)",
+      "address": "https://win.ani.sidestore.io"
+    },
+    {
+      "name": "jkcoxson",
+      "address": "https://ani.jkcoxson.com"
+    },
+    {
+      "name": "nythepegasus",
+      "address": "https://ani.npeg.us"
+    },
+    {
+      "name": "ethxn Omnisette",
+      "address": "https://omni.ethxn.xyz"
+    },
+    {
+      "name": "crystall1nedev",
+      "address": "https://anisette.crystall1ne.dev"
     }
   ]
 }
