@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "StikStore",
+      "address": "https://link-server-stikstore-cua-ban.com"
+    }
+  ]
+}
