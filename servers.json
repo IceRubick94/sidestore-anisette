@@ -1,6 +1,10 @@
 {
   "servers": [
     {
+      "name": "StikStore (Mac)",
+      "address": "https://stikstore.app"
+    },
+    {
       "name": "SideStore (New)",
       "address": "https://new.ani.sidestore.io"
     },
