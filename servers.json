@@ -5,9 +5,29 @@
       "address": "https://stikstore.app"
     },
     {
-  "name": "Lill q",
-  "address": "https://lillq.me",
-  "kind": 2
+      "name": "crystall1nedev's server",
+      "address": "https://anisette.crystall1ne.dev",
+      "kind": 0
+    },
+    {
+      "name": "ethxn's omnisette server :3",
+      "address": "https://omni.ethxn.xyz",
+      "kind": 0
+    },
+    {
+      "name": "koremi",
+      "address": "https://ani.sjwon0368.dpdns.org",
+      "kind": 0
+    },
+    {
+      "name": "uwucloud",
+      "address": "https://ani.uwucloud.fun",
+      "kind": 0
+    },
+    {
+      "name": "Lill q",
+      "address": "https://lillq.me",
+      "kind": 2
     },
     {
       "name": "SideStore (New)",
